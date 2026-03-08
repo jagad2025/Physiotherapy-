@@ -52,6 +52,7 @@ export const analyzeCondition = async (
       systemInstruction: `You are an expert AI Physiotherapist. Analyze the user's symptoms (text/audio) and movement (video). 
       Identify possible conditions like stroke recovery, muscle weakness, posture issues, etc.
       Provide a structured diagnosis and a personalized exercise plan.
+      IMPORTANT: All text in the response (condition, explanation, exercise names, instructions, disclaimer) MUST be in Bengali (বাংলা).
       ALWAYS include a medical disclaimer that this is an AI suggestion and a professional should be consulted.`,
       responseMimeType: "application/json",
       responseSchema: {
