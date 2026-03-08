@@ -1,0 +1,8 @@
+{
+  "name": "PhysioAI - Smart Physiotherapy Assistant",
+  "description": "AI-powered physiotherapy diagnosis and exercise recommendation app using voice, text, and video analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
